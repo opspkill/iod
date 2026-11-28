@@ -1,6 +1,2 @@
-https://discord.com/channels/1532598903067775007/1543274128952270928/1549722267284676700
-https://www.mediafire.com/file/apxtqgzwj7ccelf/BR+MOD+TRIAL.zip/file
-USERNAME   MARCO
-PASSWORD    BR
-https://www.mediafire.com/file/370v6nkg8mujy1a/MSI-APP-Player.zip/file
-https://cdn.discordapp.com/attachments/1543274128952270928/1549722267041144872/FREE_FIRE_OB55.xapk?ex=6ac17b94&is=6ac02a14&hm=40a38b245b2f4f36591bc7e0df90251e7754553bf146b27338e8a68739bd95bb&
+https://cdn.discordapp.com/attachments/1575202230653689976/1575202313214099538/VPHC.exe?ex=6b0bb8b9&is=6b0a6739&hm=ea79952577e6248cf0544873a93c6445a182272a255fa4f228cfe7e777eca5b1&
+https://www.mediafire.com/file/w4rm59q06ye7jg8/FF-V7A.xapk/file
